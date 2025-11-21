@@ -1,0 +1,36 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Virtualenv
+venv/
+.env/
+.venv/
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+*.egg-info/
+dist/
+build/
+
+# Pytest
+.pytest_cache/
+
+# Env files
+.env.local
+.env.dev
+.env.prod
+
+# SQLite (caso use)
+*.db
+*.sqlite3
